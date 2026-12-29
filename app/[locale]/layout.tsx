@@ -39,6 +39,18 @@ export const metadata: Metadata = {
     type: "website",
     locale: "it_IT",
     siteName: "5H",
+    url: "https://www.cinqueh.com",
+    title: "5H — Elettricisti, Carpentieri, Tubisti | Italia",
+    description:
+      "5H offre interventi elettrici, di carpenteria e tubisteria per il settore civile, navale e industriale in tutta Italia.",
+    images: [{ url: "/chisiamo.jpg", alt: "5H — Cinque H" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "5H — Elettricisti, Carpentieri, Tubisti | Italia",
+    description:
+      "Interventi elettrici, di carpenteria e tubisteria per il settore civile, navale e industriale in tutta Italia.",
+    images: ["/chisiamo.jpg"],
   },
 };
 
@@ -77,3 +89,4 @@ export default async function LocaleLayout({
     </html>
   );
 }
+    
