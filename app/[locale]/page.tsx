@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "5H offre interventi elettrici, di carpenteria e tubisteria per il settore civile, navale e industriale in tutta Italia.",
   alternates: { canonical: "/" },
+  openGraph: {
+    title: "5H — Elettricisti, Carpentieri, Tubisti | Italia",
+    description:
+      "5H offre interventi elettrici, di carpenteria e tubisteria per il settore civile, navale e industriale in tutta Italia.",
+    url: "/",
+  },
 };
 
 export default function Home() {
