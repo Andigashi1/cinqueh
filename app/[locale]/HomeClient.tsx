@@ -6,8 +6,8 @@ import { Link } from "@/i18n/navigation";
 import ArrowIcon from "@/app/components/ArrowIcon";
 import WorkGallery from "@/app/components/WorkGallery";
 import { selectedImages } from "@/lib/workImages";
-import electricalDetail from "@/public/elettricisti/image1.jpeg";
-import electricalLandscape from "@/public/elettricisti/landscape.jpg";
+import electricalDetail from "@/public/elettricisti/elettricisti-piattaforma-galleria.jpg";
+import electricalLandscape from "@/public/elettricisti/elettricisti-galleria-illuminazione-piattaforma.jpg";
 import siteLandscape from "@/public/carpintieri/carpintieri4.jpg";
 import siteWork from "@/public/carpintieri/carpintieri5.jpg";
 
